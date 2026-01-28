@@ -1,0 +1,10 @@
+sources:
+  csv:
+    path: ${CSV_SOURCE_PATH}
+
+storage:
+  bronze: ${BRONZE_PATH}
+  silver: ${SILVER_PATH}
+
+dbt:
+  project_dir: ${DBT_PROJECT_PATH}

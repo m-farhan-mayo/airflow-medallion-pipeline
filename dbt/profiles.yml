@@ -1,0 +1,15 @@
+project_1a:
+    target: dev
+    outputs:
+        dev:
+            type: duckdb
+            path: ../data/gold/project_1a.duckdb
+            threads: 4
+
+dbt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/gold/project_1a.duckdb   # relative to where dbt is run from
+      threads: 4

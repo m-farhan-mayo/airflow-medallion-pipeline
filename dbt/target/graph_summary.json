@@ -1,0 +1,1 @@
+{"_invocation_id": "582e3c86-0b03-4489-9fd0-383be1e5d2a3", "linked": {"0": {"name": "source.project_1a.silver.events", "type": "source", "succ": [1]}, "1": {"name": "model.project_1a.gold_event_summary", "type": "model"}}}

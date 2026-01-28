@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: silver
+    description: "Cleaned Silver layer CSV"
+    meta:
+      external_location: '../data/silver/events_clean.csv' 
+    tables:
+      - name: events
+        description: "Cleaned events data"
+        columns:
+          - name: event_id
+            description: "Unique event identifier"
+          - name: user_id
+            description: "User who triggered the event"
+          - name: event_type
+            description: "Type of event (login, click, etc.)"
+          - name: timestamp
+            description: "When the event occurred"
